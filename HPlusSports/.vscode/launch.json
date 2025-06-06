@@ -9,9 +9,9 @@
             "type": "coreclr",
             "request": "launch",
             "preLaunchTask": "build",
-            "program": "${workspaceFolder}/HPlusSports.Web/bin/Debug/net5.0/HPlusSports.Web.dll",
+            "program": "${workspaceFolder}/HPlusSports.App/bin/Debug/net5.0/HPlusSports.App.dll",
             "args": [],
-            "cwd": "${workspaceFolder}/HPlusSports.Web",
+            "cwd": "${workspaceFolder}/HPlusSports.App",
             "stopAtEntry": false,
             "serverReadyAction": {
                 "action": "openExternally",
